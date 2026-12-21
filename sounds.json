@@ -1,0 +1,5 @@
+{
+  "shot":   {"subtitle": "subtitles.pixelpistol.shot",   "sounds": ["pixelpistol:shot"]},
+  "empty":  {"subtitle": "subtitles.pixelpistol.empty",  "sounds": ["pixelpistol:empty"]},
+  "reload": {"subtitle": "subtitles.pixelpistol.reload", "sounds": ["pixelpistol:reload"]}
+}

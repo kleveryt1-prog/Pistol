@@ -1,0 +1,11 @@
+{
+  "item.pixelpistol.pistol": "Пистолет",
+  "item.pixelpistol.ammo_9mm": "Патроны 9 мм",
+  "key.pixelpistol.reload": "Перезарядка",
+  "key.categories.pixelpistol": "Пистолет",
+  "tooltip.pixelpistol.ammo": "Патроны: %s / %s",
+  "tooltip.pixelpistol.controls": "ЛКМ - огонь, ПКМ - прицел, R - перезарядка",
+  "subtitles.pixelpistol.shot": "Выстрел",
+  "subtitles.pixelpistol.empty": "Щелчок",
+  "subtitles.pixelpistol.reload": "Перезарядка"
+}

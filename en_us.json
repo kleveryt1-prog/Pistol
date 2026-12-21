@@ -1,0 +1,11 @@
+{
+  "item.pixelpistol.pistol": "Pistol",
+  "item.pixelpistol.ammo_9mm": "9mm Ammo",
+  "key.pixelpistol.reload": "Reload",
+  "key.categories.pixelpistol": "Pistol",
+  "tooltip.pixelpistol.ammo": "Ammo: %s / %s",
+  "tooltip.pixelpistol.controls": "LMB - fire, RMB - aim, R - reload",
+  "subtitles.pixelpistol.shot": "Gunshot",
+  "subtitles.pixelpistol.empty": "Click",
+  "subtitles.pixelpistol.reload": "Reloading"
+}
