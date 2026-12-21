@@ -1,0 +1,19 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - run: |
+          unzip -o "$(ls *.zip | head -n 1)" -d unpacked
+          cd unpacked/pixelpistol
+          bash ./gradlew build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pixelpistol-jar
+          path: unpacked/pixelpistol/build/libs/*.jar
